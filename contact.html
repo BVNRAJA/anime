@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeWorld</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url(anime_girls_selective_coloring_black_background_dark_background_simple_background-2184281.jpg!d);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.75);
+            padding: 15px 40px;
+            border-bottom: 3px solid orangered;
+        }
+
+        h1 {
+            color: orangered;
+            font-size: 28px;
+        }
+
+        .link {
+            display: flex;
+            gap: 30px;
+        }
+
+        .link a {
+            font-size: 18px;
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 6px 12px;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .link a:hover {
+            background-color: orangered;
+            color: black;
+            border-radius: 5px;
+        }
+
+        h2 {
+            color: orangered;
+            text-align: center;
+            font-size: 35px;
+            margin-top: 50px;
+        }
+
+        p {
+            color: #fff;
+            margin: 40px auto;
+            max-width: 800px;
+            font-size: 17px;
+            line-height: 1.6;
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+
+        .windows {
+            margin: 0px auto;
+            max-width: 900px;
+            background-color: rgba(0, 0, 0, 0.7);
+            border: 2px solid orangered;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 0 10px orangered;
+        }
+
+        .windows h3 {
+            font-size: 20px;
+            color: orangered;
+            margin-bottom: -10px;
+        }
+
+        .windows p {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .windows a {
+            display: inline-block;
+            background-color: orangered;
+            color: black;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .windows input, .windows textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 10px;
+           
+        }
+
+        .windows-text {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .contact-info {
+            text-align: center;
+            margin: 30px auto;
+            color: #fff;
+            font-size: 18px;
+            line-height: 2.2;
+        }
+
+        .contact-info a {
+            text-decoration: none;
+            color: orangered;
+            font-weight: bold;
+            margin: 0 8px;
+        }
+
+       
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+                padding: 15px;
+            }
+
+            .link {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                margin: 20px auto;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h1>AnimeWorld</h1>
+        <div class="link">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="animes.html">Animes</a>
+            <a href="upcoming.html">Upcoming</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <h2>AnimeWorld</h2>
+
+    
+    <div class="contact-info">
+        <div>
+            <strong>Email:</strong>
+            <a href="mailto:bvnrajask@gmail.com">bvnrajask@gmail.com</a>
+        </div>
+        <div>
+            <strong>Phone:</strong>
+            <a href="tel:+9876543210">+9876543210</a>
+        </div>
+        <div>
+            <strong>Follow us on:</strong>
+            <a href="#">Instagram</a> |
+            <a href="#">Facebook</a> |
+            <a href="#">Twitter</a>
+        </div>
+    </div>
+
+    <section class="windows">
+        <div class="windows-text">
+            <h3>Welcome to AnimeWorld</h3>
+            <label for="">Your Name:</label> <br>
+            <input type="text" name="" id="" placeholder="Enter Your Name">
+            <br> <br>
+            <label for="">Your Email:</label> <br>
+            <input type="email" name="" id="" placeholder="Enter Your Email">
+            <br> <br>
+            <label for="">Your Message:</label> <br>
+            <textarea name="" id="" cols="30" rows="5" placeholder="Enter Your Message"></textarea>
+        </div>
+        <a href="#">Send Message</a>
+    </section>
+</body>
+
+</html>

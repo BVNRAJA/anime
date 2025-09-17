@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeWorld</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url(anime_girls_selective_coloring_black_background_dark_background_simple_background-2184281.jpg!d);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.75);
+            padding: 15px 40px;
+            border-bottom: 3px solid orangered;
+        }
+
+        h1 {
+            color: orangered;
+            font-size: 28px;
+        }
+
+        .link {
+            display: flex;
+            gap: 30px;
+        }
+
+        .link a {
+            font-size: 18px;
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 6px 12px;
+            transition: 0.3s;
+            position: relative;
+        }
+
+
+
+        .link a:hover {
+            background-color: orangered;
+            color: black;
+            border-radius: 5px;
+        }
+
+    button {
+      font-size: 18px;
+      width: 250px;
+      margin-top: 20px;
+      color: orangered;
+      border: 2px solid rgb(0, 0, 0);
+      background-color: rgba(24, 23, 23, 0.66);
+      font-weight: bold;
+      border-radius: 20px;
+      padding: 10px;
+    }
+
+    button:hover {
+      color: orangered;
+      background-color: black;
+      cursor: pointer;
+      transition: 0.3s;
+      letter-spacing: 0.1em;
+    }
+
+   
+    .hero {
+      max-width: 800px;       
+      margin: 40px auto;      
+      padding: 0 20px;        
+      text-align: center;   
+    }
+
+    .hero p {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 14px;
+      line-height: 1.6;
+      margin-top: 12px;
+    }
+
+    .hero h3 {
+      font-size: 23px;
+      color: orangered;
+      margin-top: 25px;
+    }
+    @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .image img {
+                max-width: 250px;
+                margin-top: 20px;
+            }
+        }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+      }
+
+      .link {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      button {
+        width: 200px;
+      }
+    
+      .hero {
+        margin: 20px auto;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <h1>AnimeWorld</h1>
+    <div class="link">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="animes.html">Animes</a>
+      <a href="upcoming.html">Upcoming</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h3>🌸 Welcome to Tamil AnimeWorld </h3>
+    <p>
+      Dive into the world of anime - in Tamil!
+      Here at <b>Tamil AnimeWorld</b>, we bring you anime updates, reviews, rankings, and discussions completely
+      focused on Tamil anime fans.
+      Whether you love classics like Naruto, One Piece, and Dragon Ball Z or trending hits like Demon Slayer and
+      Attack on Titan - we've got everything for you in one place.
+    </p>
+    <a href="animes.html"><button>Explore Animes</button></a>
+
+    <h3>✨ Why AnimeWorld?</h3>
+    <p>
+      🔸 Anime updates in simple English, made for Tamil anime fans. <br>
+      🔸 Latest Tamil dubbed anime releases. <br>
+      🔸 Upcoming anime projects & events in Tamil. <br>
+      🔸 Anime memes, fan arts, and community posts. <br>
+      🔸 Always updated anime rankings and recommendations.
+    </p>
+
+    <h3>🔥 What You'll Find Here</h3>
+    <p>
+      👉 Top 10 Tamil dubbed animes every month. <br>
+      👉 Release calendar for upcoming Tamil anime shows. <br>
+      👉 Anime character backstories explained in English for Tamil viewers. <br>
+      👉 A growing Tamil anime fanbase to connect with. <br>
+      👉 Special sections for fan-made content and discussions.
+    </p>
+
+    <a href="animes.html"> <button>Animes</button></a>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeWorld</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url(anime_girls_selective_coloring_black_background_simple_background_dark_background-2125225.jpg!d);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(0, 0, 0, 0.75);
+            padding: 15px 40px;
+            border-bottom: 3px solid orangered;
+        }
+
+        h1 {
+            color: orangered;
+            font-size: 28px;
+        }
+
+        .link {
+            display: flex;
+            gap: 30px;
+        }
+
+        .link a {
+            font-size: 18px;
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 6px 12px;
+            transition: 0.3s;
+            position: relative;
+        }
+
+
+
+        .link a:hover {
+            background-color: orangered;
+            color: black;
+            border-radius: 5px;
+        }
+
+    h2 {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 32px;
+      color: orangered;
+    }
+
+    .anime-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1100px;
+      margin: 0 auto 50px;
+      padding: 0 20px;
+    }
+
+    .card {
+      background-color: rgba(0, 0, 0, 0.7);
+      border: 2px solid orangered;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 0 8px orangered;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      color: orangered;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #ddd;
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <h1>AnimeWorld</h1>
+    <div class="link">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="animes.html">Animes</a>
+      <a href="upcoming.html" class="active">Upcoming</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <h2>Upcoming Animes</h2>
+
+  <div class="anime-grid">
+    <div class="card">
+      <img src="1000013428.avif" alt="Solo Leveling">
+      <h3>Solo Leveling: Season 2</h3>
+      <p>Release: 2025<br> The journey of Sung Jin-Woo continues in this highly anticipated sequel!</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.myanimelist.net/images/anime/1015/138006.jpg" alt="One Punch Man S3">
+      <h3>One Punch Man: Season 3</h3>
+      <p>Release: 2025<br> The strongest hero Saitama is back with more epic battles.</p>
+    </div>
+
+    <div class="card">
+      <img src="jujutsu-kaisen.avif" alt="Jujutsu Kaisen Movie">
+      <h3>Jujutsu Kaisen: Movie 2</h3>
+      <p>Release: 2025<br> A brand new movie featuring the sorcerers of Jujutsu Tech.</p>
+    </div>
+
+    <div class="card">
+      <img src="aRrLKKA_700b.jpg" alt="Attack on Titan Spin-off">
+      <h3>Attack on Titan: Spin-off</h3>
+      <p>Release: 2025<br> A new story set in the world of Titans. Fans can't wait!</p>
+    </div>
+
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeWorld</title>
+    <style>
+        * {
+            margin: 0;
+
+        }
+        body{
+            background-color: black;
+        }
+        video{
+            width: 86.2%;
+            margin-left: 100px;
+        
+           
+        }
+         @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .image img {
+                max-width: 250px;
+                margin-top: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+                padding: 15px;
+            }
+
+            .link {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            button {
+                width: 200px;
+            }
+
+            .hero {
+                margin: 20px auto;
+                text-align: center;
+            }
+           
+        }
+    </style>
+</head>
+
+<body>
+  
+    
+    <video controls autoplay loop>
+        <source src="videoplayback.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+
+   </body>
+
+</html>
